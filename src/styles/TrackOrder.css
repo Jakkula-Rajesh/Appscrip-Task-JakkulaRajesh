@@ -1,0 +1,8 @@
+.track-modal { position: fixed; inset:0; display:flex; align-items:center; justify-content:center; background: rgba(0,0,0,0.4); z-index:2100; }
+.track-panel { background:#fff; width:320px; border-radius:6px; box-shadow:0 8px 24px rgba(0,0,0,0.2); overflow:hidden; }
+.track-header { display:flex; justify-content:space-between; align-items:center; padding:12px 16px; border-bottom:1px solid #eee; }
+.track-body { padding:16px; }
+.track-body form { display:flex; flex-direction:column; gap:8px; }
+.track-body input { padding:8px; border:1px solid #ddd; border-radius:4px; }
+.track-body button { background:#111; color:#fff; border:none; padding:8px; border-radius:4px; cursor:pointer; }
+.track-result { margin-top:12px; color:#333; }

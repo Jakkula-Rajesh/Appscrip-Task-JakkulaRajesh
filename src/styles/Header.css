@@ -1,0 +1,169 @@
+.header {
+  width: 100%;
+  background-color: #fff;
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 40px;
+  background-color: #F0F0F0;
+  font-size: 14px;
+}
+
+.header-top-left button {
+  background: none;
+  border: none;
+  margin-right: 20px;
+  cursor: pointer;
+}
+
+.header-top-right ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.header-top-right a {
+  text-decoration: none;
+  color: #333;
+}
+
+.header-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  border-bottom: 1px solid #E5E5E5;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.search-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-bar input {
+  padding: 10px 40px 10px 20px;
+  width: 300px;
+  border: 1px solid #E5E5E5;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.search-bar input:focus {
+  outline: none;
+  border-color: #333;
+  box-shadow: 0 0 0 2px rgba(0,0,0,0.1);
+}
+
+.search-btn {
+  position: absolute;
+  right: 10px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+}
+
+.search-btn:hover {
+  opacity: 1;
+}
+
+.header-actions {
+  display: flex;
+  gap: 20px;
+}
+
+.header-actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.cart-count {
+  display: inline-block;
+  background: #ff3b30;
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 12px;
+  margin-left: 6px;
+  vertical-align: top;
+}
+
+.track-order-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #333;
+  font-size: 14px;
+}
+
+.main-nav {
+  padding: 15px 40px;
+  border-bottom: 1px solid #E5E5E5;
+}
+
+.main-nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 40px;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .header-top {
+    padding: 10px 20px;
+  }
+
+  .header-main {
+    padding: 15px 20px;
+    flex-wrap: wrap;
+  }
+
+  .search-bar {
+    order: 3;
+    width: 100%;
+    margin-top: 15px;
+  }
+
+  .search-bar input {
+    width: 100%;
+  }
+
+  .main-nav ul {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .header-top {
+    display: none;
+  }
+
+  .main-nav {
+    overflow-x: auto;
+  }
+
+  .main-nav ul {
+    justify-content: flex-start;
+    padding-bottom: 5px;
+  }
+}
